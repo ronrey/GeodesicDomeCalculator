@@ -1,0 +1,11 @@
+{
+  "name": "geodesic-dome-calculator",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Geodesic dome design: frequency, class, axis, great- and lesser-circle cuts, struts, hubs, panels, skin, volumes and cut lists.",
+  "scripts": {
+    "test": "node --test test/",
+    "serve": "python3 -m http.server 5180"
+  }
+}
